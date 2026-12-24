@@ -1,0 +1,18 @@
+# Graphify caché local y archivos temporales/sidecars
+graphify-out/cache/
+graphify-out/.graphify_*
+graphify-out/.needs_update
+
+# Python / entornos virtuales
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Archivos temporales y de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+~$*

@@ -1,0 +1,82 @@
+<mxfile host="app.diagrams.net" modified="2026-12-15T19:25:00.000Z" agent="Antigravity" version="24.7.17">
+  <diagram id="minera-andes-entorno-inicial" name="Entorno Tecnológico Inicial">
+    <mxGraphModel dx="1420" dy="820" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="MINERA AURÍFERA LOS ANDES S.A.C. — DIAGRAMA GENERAL DEL ENTORNO TECNOLÓGICO INICIAL (~800 USUARIOS)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;fontColor=#0F2942;" vertex="1" parent="1">
+          <mxGeometry x="80" y="15" width="1240" height="35" as="geometry" />
+        </mxCell>
+        <mxCell id="z_cloud" value="CONECTIVIDAD EXTERNA, PERÍMETRO Y NUBE" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fillColor=#EFF6FF;strokeColor=#3B82F6;fontStyle=1;fontColor=#1D4ED8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="65" width="1320" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="wan" value="Internet / ISP Regional&#xa;Portal Proveedores (ACT-08)&#xa;⚠ Sin NGFW/WAF actual" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="70" y="105" width="240" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="fw" value="Firewall NGFW / WAF / VPN&#xa;[CONTROL PROPUESTO]&#xa;Mitiga R-01, R-05, R-08" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;dashed=1;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="105" width="260" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="mail" value="Correo y Suite en la Nube&#xa;(ACT-17)&#xa;⚠ Falta MFA obligatorio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2563EB;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="105" width="260" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="bkp" value="Respaldos Inmutables Nube 3-2-1&#xa;[CONTROL PROPUESTO] (ACT-18)&#xa;Mitiga R-02 (Ransomware)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;dashed=1;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1050" y="105" width="270" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="z_core" value="NÚCLEO DE RED ACTUAL, SERVIDORES, BASES DE DATOS Y APLICACIONES" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fillColor=#F1F5F9;strokeColor=#475569;fontStyle=1;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="40" y="235" width="1320" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="lan" value="Núcleo LAN Actual (ACT-12)&#xa;Router_Minera (Cisco 2911)&#xa;Switch0 (Cisco 2960-24TT)&#xa;⚠ Red plana sin aislamiento VLAN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="280" width="270" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="srv" value="Servidores Críticos (ACT-03 / ACT-04)&#xa;ERP &amp; Control de Bodega&#xa;SCADA · NVR CCTV · Central VoIP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F2942;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="280" width="270" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="Bases de Datos (ACT-05 / ACT-06)&#xa;BD ERP / Nómina (800) / Oro&#xa;BD Bodega / Asistencia / SCADA&#xa;⚠ Sin cifrado ni mínimo privilegio" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="280" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="web" value="Aplicaciones Web (ACT-07 / ACT-08)&#xa;Intranet Bodega &amp; Asistencia&#xa;Portal Corporativo&#xa;⚠ Sin HTTPS interno ni WAF" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0F2942;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="280" width="310" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="Autenticación (ACT-09)&#xa;Directorio Local actual&#xa;[PROPUESTO] RADIUS 802.1X + SIEM" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;dashed=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="70" y="410" width="270" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="vlans" value="[PROPUESTO] Segmentación en 8 VLANs + ACLs Estrictas&#xa;VLAN 10 Admin/ERP | VLAN 20 Campamento/BYOD | VLAN 30 Bodega | VLAN 40 SCADA/OT&#xa;VLAN 50 CCTV | VLAN 60 VoIP | VLAN 70 Servidores/BD | VLAN 99 Gestión TIC" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;dashed=1;fontSize=11;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="410" width="940" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="z_zones" value="ZONAS OPERATIVAS, REDES INALÁMBRICAS Y USUARIOS (~800 USUARIOS)" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fillColor=#F8FAFC;strokeColor=#64748B;fontStyle=1;fontColor=#1E293B;" vertex="1" parent="1">
+          <mxGeometry x="40" y="555" width="1320" height="295" as="geometry" />
+        </mxCell>
+        <mxCell id="z1" value="Zona 1: Administrativa y Campamento (~160)&#xa;Gerencia, Finanzas, TTHH, TIC, Comedor&#xa;Laptop0 (192.168.10.11) · Smartphone_COMEDOR&#xa;AccessPoint0 / AccessPoint1 (PSK compartida)&#xa;Datos sensibles: Nómina, biométricos (ACT-10/11)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="70" y="600" width="380" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="z2" value="Zona 2: Planta de Procesamiento y Bodega (~220)&#xa;Enlace inalámbrico PtP (15 m altura)&#xa;Consolas SCADA · Terminales Asistencia (ACT-02)&#xa;Cámaras CCTV · Tabletas supervisores (ACT-15)&#xa;⚠ Equipos domésticos en zona operativa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E3A5F;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="505" y="600" width="390" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="z3" value="Zona 3: Túnel de Extracción Subterráneo (~420)&#xa;Lat -3.9966, Lon -78.6006 (1,338 m)&#xa;VoIP Emergencia · CCTV · Telemetría&#xa;⚠ Sin cobertura Wi-Fi confiable (APs inviables)&#xa;[PROPUESTO] Equipos IP67 + Leaky Feeder / DAS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="945" y="600" width="375" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=2;" edge="1" parent="1" source="wan" target="lan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#D97706;dashed=1;strokeWidth=2;" edge="1" parent="1" source="wan" target="fw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1" source="lan" target="srv">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;strokeWidth=1.5;" edge="1" parent="1" source="srv" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#1E293B;strokeWidth=1.5;" edge="1" parent="1" source="db" target="web">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#059669;strokeWidth=2;" edge="1" parent="1" source="z1" target="z2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;html=1;strokeColor=#DC2626;dashed=1;strokeWidth=2;" edge="1" parent="1" source="z2" target="z3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
